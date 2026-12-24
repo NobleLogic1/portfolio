@@ -4,7 +4,6 @@ Noble Logic. I build and ship full-stack products: auth, data, embeds, ads, and 
 
 South Florida. U.S. Army veteran. Available for full-stack and product engineering roles.
 
-- Site: [noblelogicllc.com](https://noblelogicllc.com)
 - GitHub: [github.com/NobleLogic1](https://github.com/NobleLogic1)
 - Email: noblelogic1@gmail.com
 
@@ -27,7 +26,6 @@ A maintained CLIP embedding API. Text and image embeddings over HTTP, without ma
 - Public API surface: [clip-api-public](https://github.com/NobleLogic1/clip-api-public)
 - FastAPI edition: [clip-maintained-api](https://github.com/NobleLogic1/clip-maintained-api) (archived)
 - Landing page: [clip-maintained-landing](https://github.com/NobleLogic1/clip-maintained-landing)
-- Hosted: [noblelogicllc.com](https://noblelogicllc.com)
 
 What I own: the API contract, the deployment pipeline, and the docs. This is the project I point to when someone asks if I can design an interface other developers will actually use.
 
